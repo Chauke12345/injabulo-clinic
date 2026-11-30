@@ -3520,3 +3520,47 @@ body:has(.services-page) {
     white-space: pre-line;
 }
 
+
+/* Local SEO heading in homepage hero */
+.hero-content > .hero-location-heading {
+    color: #278b91;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(20px, 2vw, 26px);
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 14px;
+}
+
+@media (max-width: 600px) {
+    .hero-content > .hero-location-heading {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+}
+
+
+/* Homepage manual PWA install button */
+.hero-content .install-button {
+    padding: 13px 22px;
+    border: 1px solid #278b91;
+    border-radius: 8px;
+    background: #278b91;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-content .install-button:hover {
+    background: #174c4b;
+    border-color: #174c4b;
+    transform: translateY(-2px);
+}
+
+.hero-content .install-button:focus-visible {
+    outline: 3px solid rgba(39, 139, 145, 0.35);
+    outline-offset: 3px;
+}
+
