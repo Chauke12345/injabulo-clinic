@@ -1,4 +1,4 @@
-from django.contrib import messages
+﻿from django.contrib import messages
 from django.shortcuts import render, redirect
 from .models import HomepageContent, Appointment
 from .forms import AppointmentForm
@@ -151,7 +151,7 @@ def booking_app_preview(request):
     form = AppointmentForm()
     messages.success(
         request,
-        "DEMO ONLY — Your sample booking reference is DEMO-001. "
+        "DEMO ONLY â€” Your sample booking reference is DEMO-001. "
         "No appointment has been saved and no clinic notification has been sent."
     )
     return render(request, "core/booking_app.html", {
@@ -170,6 +170,7 @@ Disallow: /admin/
 Disallow: /dashboard/
 Disallow: /booking-app/preview/
 
-Sitemap: https://injabulo-clinic-website-production.up.railway.app/sitemap.xml
+Sitemap: https://injabuloclinic.co.za/sitemap.xml
 """
     return HttpResponse(content, content_type="text/plain")
+

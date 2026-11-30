@@ -1,4 +1,4 @@
-{% load static %}
+﻿{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,14 +9,14 @@
 
     <meta name="description" content="Visit Injabulo Clinic in East Lynne, Pretoria for healthcare and wellness services. Explore our services and submit an online appointment request. Your health, your beauty, our care.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://injabulo-clinic-website-production.up.railway.app/">
+    <link rel="canonical" href="https://injabuloclinic.co.za/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Injabulo Clinic">
     <meta property="og:title" content="Injabulo Clinic East Lynne, Pretoria">
     <meta property="og:description" content="Your health, your beauty, our care. Explore healthcare and wellness services at Injabulo Clinic in East Lynne, Pretoria.">
-    <meta property="og:url" content="https://injabulo-clinic-website-production.up.railway.app/">
-    <meta property="og:image" content="https://injabulo-clinic-website-production.up.railway.app/static/core/images/injabulo-clinic-logo.png">
+    <meta property="og:url" content="https://injabuloclinic.co.za/">
+    <meta property="og:image" content="https://injabuloclinic.co.za/static/core/images/injabulo-clinic-logo.png">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Injabulo Clinic East Lynne, Pretoria">
@@ -552,7 +552,7 @@
                         <p>{{ service.short_description }}</p>
                         <a href="{% url 'services:service_detail' service.slug %}"
                            class="about-link">
-                            Learn More →
+                            Learn More â†’
                         </a>
                     </article>
                 {% empty %}
@@ -613,7 +613,7 @@
         {% endif %}
 
         <div class="home-team-actions">
-            <a href="{% url 'team:team_list' %}" class="primary-button">Meet the Full Team →</a>
+            <a href="{% url 'team:team_list' %}" class="primary-button">Meet the Full Team â†’</a>
         </div>
     </div>
 </section>
@@ -727,8 +727,8 @@ window.addEventListener("appinstalled", function() {
 
         <div class="clinic-footer-hours">
             <h3>Operating Hours</h3>
-            <p><strong>Monday – Friday:</strong><br>08:00 – 17:00</p>
-            <p><strong>Saturday:</strong><br>09:00 – 13:00</p>
+            <p><strong>Monday â€“ Friday:</strong><br>08:00 â€“ 17:00</p>
+            <p><strong>Saturday:</strong><br>09:00 â€“ 13:00</p>
         </div>
 
         <div class="clinic-footer-social">
@@ -990,6 +990,7 @@ document.addEventListener("DOMContentLoaded", function () {
 {% include 'core/includes/floating_whatsapp.html' %}
 </body>
 </html>
+
 
 
 
